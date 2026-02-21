@@ -1,0 +1,12 @@
+node_modules/
+dist/
+backend/venv/
+backend/__pycache__/
+backend/scans/
+backend/sessions/
+backend/.env
+__pycache__/
+.ruff_cache/
+*.pyc
+*.kate-swp
+.enode_progress
