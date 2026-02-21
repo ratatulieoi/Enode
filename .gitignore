@@ -1,4 +1,5 @@
 node_modules/
+backend/client_secret.json
 dist/
 backend/venv/
 backend/__pycache__/
